@@ -1,0 +1,18 @@
+{
+  "name": "autonomous-agents-system",
+  "version": "1.0.0",
+  "main": "autonomous-agents.js",
+  "scripts": {
+    "setup": "node setup.js",
+    "install-app": "npm install && node setup.js --yes",
+    "postinstall": "node setup.js --yes",
+    "start": "node autonomous-agents.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-cron": "^3.0.2",
+    "axios": "^1.6.0",
+    "stripe": "^14.0.0",
+    "dotenv": "^16.3.1"
+  }
+}
